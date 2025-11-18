@@ -1,0 +1,142 @@
+<html>
+    <head>
+        <title>
+            CLOTHING
+        </title>
+        <style>
+            body
+            {
+                margin: 0;
+                padding: 0;
+                background-image: url(https://www.jdinstitute.edu.in/media/2024/02/Sustainable-Fashion-and-Its-Importance-In-Daily-Life-2.jpg); background-repeat: no-repeat; background-size: cover;
+                text-align: center;
+            }
+            h1
+            {
+                text-align: center;
+                color:rgb(0, 0, 0);
+                text-decoration:underline;
+                background-color: #fff;
+                border-radius: 40px;
+                padding: 10px;
+                box-sizing: border-box;
+            }      
+            .brand
+            {
+                color: #1b126d;
+                font-weight: bold;
+                font-size: 30px;
+            }
+            .content
+            {
+                color: rgb(12, 102, 72);
+                font-size: 20px;
+                padding: 0;
+            }
+            .info
+            {
+                color:#490c11
+            }
+            .gallery
+            {
+                display: flex;
+                gap: 20px;
+                padding: 30px;
+                width: 90%;
+                margin: auto;      
+                justify-content: center;  
+            }
+
+
+            .product-card {
+                background: #fff;
+                padding: 30px;
+                box-shadow: 0 4px 10px rgba(213, 17, 76, 0.592);
+                transition: transform 0.5s ease, box-shadow 0.5s ease;
+                object-fit: cover;
+                justify-content: center;
+                width: 15%;
+                border-radius: 20px;
+            }
+            .product-card
+            {
+                animation: enter 3s ease-in;
+            }
+            @keyframes enter
+            {
+            from
+                {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+            to
+                {
+                    opacity: 1;
+                    transform: translateY(20px);
+                }
+            }
+
+
+            .product-card:hover
+            {
+                transform: scale(1.05);
+                box-shadow: 0 8px 20px rgba(165, 109, 109, 0.2);
+            }
+            .product-card img
+            {
+                object-fit: cover;
+                transition: transform 0.5s ease;
+                height: fit-content;
+                width:75%;
+                padding: 10px;
+            }
+            .product-card:hover img
+            {
+                transform: scale(1);
+            }
+            .brand
+            {
+                color: #e63946;
+                font-weight: bold;
+                font-size: 18px;
+           }
+
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>CLOTHING BRAND</h1>
+        </div>
+
+        <div class="gallery">
+
+        <div class="product-card">
+        <a href="https://bgreen.in/?srsltid=AfmBOoqIj8BGdpoWccDaBpmXaU2WyTiFv1-nqS-1yLoULrz851Pe4uSy"><img src="https://bgreen.in/cdn/shop/files/YT_logo_800x800px-01_1200x1200.png?v=1614299747" /></a>
+            <div>
+                <p class="brand">bGREEN</p>
+                <a href="https://bgreen.in/pages/new-about-us"><h3 class="content">Sustainability at bGREEN</h3></a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <a href="https://www.levi.in"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzNwlmhBq-5utSadLRIMAsAoHkmGssUrPw1g&s"></a>
+            <div>
+                <p class="brand">LEVI'S</p>
+                <a href="https://www.levi.com/US/en_US/features/sustainability?srsltid=AfmBOooMHHfPanOOG_ULkqi51_gJ5AqHMBpPZu9E9OktPCRohtDuX7u-"><h3 class="content">Sustainability at Leví's</h3></a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <a href="https://originnutrition.in/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaxHB8h1CKsvdy-lGagYulHKsNdvRbD_Tqtw&s"></a>
+            <div>
+                <p class="brand">Origin Nutrition</p>
+                <a href="https://www.adidas-group.com/en/sustainability"><h3 class="content">Sustainability at Origin Nutrition</h3></a>
+            </div>
+        </div>
+
+
+        
+
+        </div>
+    </body>
+</html>
